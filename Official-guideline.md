@@ -3,8 +3,8 @@
 <h1>Wiki pages under review!</h1> 
 
 <p align="right">
-   <a href="">Next</a>
+   <a href="FAQ">Next</a>
 </p>
 <p align="right">
-   <a href="">Previous</a>
+   <a href="Facets">Previous</a>
 </p>

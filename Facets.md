@@ -52,8 +52,8 @@ The facet models have the task of suggesting facets starting from the free text 
 
 
 <p align="right">
-   <a href="">Next</a>
+   <a href="Official-guideline">Next</a>
 </p>
 <p align="right">
-   <a href="">Previous</a>
+   <a href="Facet-categories">Previous</a>
 </p>

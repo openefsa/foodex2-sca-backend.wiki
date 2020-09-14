@@ -21,8 +21,8 @@ Once the historical data has been cleaned, an analysis is performed on it to und
 For additional information on the dataset's profile check the following [file](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/openefsa/foodex2-sca-backend/profile/cleaned_df_limit_to_20.html).
 
 <p align="right">
-   <a href="">Next</a>
+   <a href="Base-term">Next</a>
 </p>
 <p align="right">
-   <a href="">Previous</a>
+   <a href="Call-apis">Previous</a>
 </p>

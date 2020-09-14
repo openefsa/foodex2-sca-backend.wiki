@@ -15,8 +15,8 @@ The base term model is in charge of suggesting a list of base terms starting fro
 
 
 <p align="right">
-   <a href="">Next</a>
+   <a href="Facet-categories">Next</a>
 </p>
 <p align="right">
-   <a href="">Previous</a>
+   <a href="Models">Previous</a>
 </p>

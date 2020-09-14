@@ -6,7 +6,5 @@
   * [Base term](Base-term)
   * [Facet Categories](Facet-categories)
   * [Facets](Facets)
-* [General tips](General-tips)
 * [Official guideline](Official-guideline)
-* [Latest changes](Latest-changes)
 * [FAQ](FAQ)

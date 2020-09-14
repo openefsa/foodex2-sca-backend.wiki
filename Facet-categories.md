@@ -14,8 +14,8 @@ The facet categories model has the task to suggest the categories that can be ac
 
 
 <p align="right">
-   <a href="">Next</a>
+   <a href="Facets">Next</a>
 </p>
 <p align="right">
-   <a href="">Previous</a>
+   <a href="Base-term">Previous</a>
 </p>
