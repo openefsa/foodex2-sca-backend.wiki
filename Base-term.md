@@ -2,7 +2,7 @@
 
 The base term model is in charge of suggesting a list of base terms starting from the free text description given in input.
 
-<h4>Technical details</h4>
+## Technical details
 * Date of training (yyyy-mm-dd): 2020-09-09;
 * Model verion: 4;
 * Records: 633940;
