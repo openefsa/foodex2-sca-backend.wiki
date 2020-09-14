@@ -18,7 +18,7 @@ The historical dataset is composed of 948398 records coming from different table
 ## Training dataset
 Once the historical data has been cleaned, an analysis is performed on it to understand how the records are made and how they can be better filtered in order to not introduce errors that can confuse the models. After this analysis the training dataset presents a total of 633940 records.
 
-For additional information on the dataset's profile check the following [file](profile/cleaned_df_limit_to_20.html).
+For additional information on the dataset's profile check the following [file](https://htmlpreview.github.io/?profile/cleaned_df_limit_to_20.html).
 
 <p align="right">
    <a href="">Next</a>
