@@ -2,12 +2,12 @@
 
 The facet models have the task of suggesting facets starting from the free text given in input and the chosen facet category.
 
-<h4>Technical details</h4>
+## Technical details
 * Date of training (yyyy-mm-dd): 2020-09-10;
 * Model verion: 4;
 * Type of model: SpaCy CNN multi text classifier;
 * Number of epochs: 10;
-* Train test split: 0.9;
+* Train test split: 0.9.
 
 ## Records for each facet category
 <p align="center">
@@ -19,7 +19,9 @@ The facet models have the task of suggesting facets starting from the free text 
     <img src="graphs/labels.svg" alt="Image"/>
 </p>
 
+## Scores for each facet category
 | Facet Category     | Accuracy (%) | Precision (%) | Recall (%) | F-score (%) |
+| ------------------ | ------------ | ------------- | ---------- | ----------- |
 | F01      | 99.6       | 81.4      | 45.3       | 45.3       |
 | F02      | 99.7       | 86.1      | 86.1       | 86.1       |
 | F03      | 98.9       | 96.0      | 79.9       | 79.9       |
