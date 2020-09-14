@@ -2,7 +2,7 @@
 
 The facet categories model has the task to suggest the categories that can be activated for the free text description given in input.
 
-<h4>Technical details</h4>
+## Technical details
 * Date of training (yyyy-mm-dd): 2020-09-10;
 * Model verion: 4;
 * Records: 633940;
