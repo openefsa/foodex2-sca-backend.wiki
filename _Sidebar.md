@@ -1,5 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-* [Introduction](Introduction)
+
+* [Home](Home)
 * [How to call APIs](Call-apis)
 * [Models](Models)
   * [Base term](Base-term)
