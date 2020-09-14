@@ -4,7 +4,7 @@ The facet categories model has the task to suggest the categories that can be ac
 
 ## Technical details
 * Date of training (yyyy-mm-dd): 2020-09-10;
-* Model verion: 4;
+* Model verion: 5;
 * Records: 633940;
 * Labels(facet categories): 27;
 * Type of model: SpaCy CNN multi text classifier;

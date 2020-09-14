@@ -4,7 +4,7 @@ The facet models have the task of suggesting facets starting from the free text 
 
 ## Technical details
 * Date of training (yyyy-mm-dd): 2020-09-10;
-* Model verion: 4;
+* Model verion: 5;
 * Type of model: SpaCy CNN multi text classifier;
 * Number of epochs: 10;
 * Train test split: 0.9.

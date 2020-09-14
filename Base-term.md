@@ -4,7 +4,7 @@ The base term model is in charge of suggesting a list of base terms starting fro
 
 ## Technical details
 * Date of training (yyyy-mm-dd): 2020-09-09;
-* Model verion: 4;
+* Model verion: 5;
 * Records: 633940;
 * Labels(base terms): 2668;
 * Base terms hierarchies used: reporting/exposure;
