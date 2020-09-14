@@ -1,6 +1,17 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-<h1>Wiki pages under review!</h1> 
+The facet categories model has the task to suggest the categories that can be activated for the free text description given in input.
+
+<h4>Technical details</h4>
+* Date of training (yyyy-mm-dd): 2020-09-10;
+* Model verion: 4;
+* Records: 633940;
+* Labels(facet categories): 27;
+* Type of model: SpaCy CNN multi text classifier;
+* Number of epochs: 10;
+* Train test split: 0.9;
+* Model accuracy - precision: 98.13% - 90.1%.
+
 
 <p align="right">
    <a href="">Next</a>
