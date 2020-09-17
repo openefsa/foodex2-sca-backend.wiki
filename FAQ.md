@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-<h1>Wiki pages under review!</h1> 
+# Under review!
 
 <p align="right">
    <a href="Official-guideline">Previous</a>
