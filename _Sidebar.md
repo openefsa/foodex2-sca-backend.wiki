@@ -3,8 +3,8 @@
 * [Home](Home)
 * [REST APIs](rest-apis)
   * Public
-     * [predict](predict)
-     * [predict_all](predict_all)
+     * [predict (GET)](predict)
+     * [predict_all (GET)](predict_all)
   * Private
 * [Models](Models)
   * [Base term](Base-term)
