@@ -35,7 +35,7 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
         "A034Q": {
             "termCode": "A034Q",
             "termExtendedName": "Filled chocolate",
-            "termScopeNote": "The group includes any type of Filled chocolate ...",
+            "termScopeNote": "The group includes any type of Filled ...",
             "deprecated": 0,
             "scientificNames": null,
             "commonNames": "chocolate with nuts$chocolate with raisins",
@@ -72,7 +72,7 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
         "A0C6P": {
             "termCode": "A0C6P",
             "termExtendedName": "Chocolate spread",
-            "termScopeNote": "The group includes Spreadable chocolate products ...",
+            "termScopeNote": "The group includes Spreadable chocolate ...",
             "deprecated": 0,
             "scientificNames": null,
             "commonNames": "nutella",
