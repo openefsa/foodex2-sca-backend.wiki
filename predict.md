@@ -1,5 +1,8 @@
 # Predict
 This API returns a list of suggested FoodEx2 codes for the given food description and the specified model.
+### Request type:
+* **GET**
+* **Content-type**: `application/json`
 
 ### Parameters
 * **text**: text in English which describe the food to codify in FoodEx2
