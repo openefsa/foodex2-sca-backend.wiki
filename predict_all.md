@@ -1,5 +1,9 @@
-# Predict_all
+# Predict_all - Public API
 This API returns a list of suggested FoodEx2 codes for the given food description.
+
+### Request type:
+* **GET**
+* **Content-type**: `application/json`
 
 ### Parameters
 * **text**: text in English which describe the food to codify in FoodEx2
