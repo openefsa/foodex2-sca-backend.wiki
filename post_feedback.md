@@ -1,0 +1,42 @@
+# Post_feedback - Private API
+This API allows to post a  feedback containing the FoodEx2 code and its food description (feedback collected are used to re-train the models).
+
+### Request type:
+* **POST**
+* **Content-type**: `application/json`
+* **x-access-token**: `secretkey`
+
+### Parameters
+* **desc**: text in English which describe the FoodEx2 code provided
+* **code**: FoodEx2 code for the provided food description
+
+<table>
+<tr>
+<td> Status </td> <td> Response </td>
+</tr>
+<tr>
+<td> Error </td>
+<td>
+
+```json
+{
+    "message": "An error occured while sending the feedback please try the administrator."
+}
+
+```
+
+</td>
+</tr>
+<tr>
+<td> Accepted </td>
+<td>
+
+```json
+{
+    "message": "Feedback sent correctly."
+}
+```
+
+</td>
+</tr>
+</table>
