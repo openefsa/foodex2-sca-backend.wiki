@@ -1,7 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 * [Home](Home)
-* [How to call APIs](Call-apis)
+* [REST APIs](rest-apis)
+  * Public
+  * Private
 * [Models](Models)
   * [Base term](Base-term)
   * [Facet Categories](Facet-categories)
