@@ -6,6 +6,8 @@
      * [predict](predict)
      * [predict_all](predict_all)
   * Private
+     * [post_feedback](post_feedback)
+     * [get_codes](get_codes)
 * [Models](Models)
   * [Base term](Base-term)
   * [Facet Categories](Facet-categories)
