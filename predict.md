@@ -1,4 +1,4 @@
-# Predict
+# Predict - Public API
 This API returns a list of suggested FoodEx2 codes for the given food description and the specified model.
 ### Request type:
 * **GET**
