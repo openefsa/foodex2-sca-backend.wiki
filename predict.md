@@ -6,7 +6,7 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 * **model**: model to query 
   * **BT** : query baseterm model,
   * **CAT**: query categories model,
-  * **F`xy`**: query facets in category (x between [0,3] - y between [1,9]) 
+  * **F`xy`**: query facets in category (`x` between [0,3] - `y` between [1,9]) 
 * **threshold**: minimum percentage of accuracy (between [0,1]) each term has to have in order to be returned
 
 <table>
