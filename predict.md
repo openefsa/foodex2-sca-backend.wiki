@@ -14,7 +14,7 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 <td> Example </td> <td> Response </td>
 </tr>
 <tr>
-<td> htttp://api_namespace/predict?text=chocolate+bar+with+hazelnuts&model=BT&threshold=0.8 </td>
+<td> htttp://api_namespace/<br\>predict?<br\>text=chocolate+bar+with+hazelnuts&<br\>model=BT&<br\>threshold=0.8 </td>
 <td>
 
 ```json
@@ -51,7 +51,7 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 </td>
 </tr>
 <tr>
-<td> htttp://api_namespace/predict?text=chocolate+bar+with+hazelnuts&model=F04&threshold=0.25 </td>
+<td> htttp://api_namespace/<br\>predict?<br\>text=chocolate+bar+with+hazelnuts&<br\>model=F04&<br\>threshold=0.25 </td>
 <td>
 
 ```json
