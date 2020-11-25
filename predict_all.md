@@ -1,0 +1,51 @@
+# Predict_all
+This API returns a list of suggested FoodEx2 codes for the given food description.
+
+### Parameters
+* **text**: text in English which describe the food to codify in FoodEx2
+* **threshold**: minimum percentage of accuracy (between [0,1]) each term has to have in order to be returned
+
+<table>
+<tr>
+<td> Example </td> <td> Response </td>
+</tr>
+<tr>
+<td> htttp://api_namespace/<br\>predict_all?<br\>text=chocolate+bar+with+hazelnuts&<br\>model=BT&<br\>threshold=0.8 </td>
+<td>
+
+```json
+{
+    "bt": {},
+    "cat": {
+        "F04": {
+            "code": "F04",
+            "name": "ingred",
+            "label": "Ingredient",
+            "scopeNote": "This facet collects ingredients ...",
+            "attributeReportable": "O",
+            "attributeSingleOrRepeatable": "repeatable",
+            "deprecated": 0,
+            "acc": 0.8728139400482178,
+            "facets": {
+                "A014L": {
+                    "termCode": "A014L",
+                    "termExtendedName": "Hazelnuts",
+                    "termScopeNote": "Tree nuts from the plant ...",
+                    "deprecated": 0,
+                    "scientificNames": "Corylus avellana L.",
+                    "commonNames": "Cobnuts$Common hazelnut",
+                    "allFacets": "F01.A0CFH$F02.A066R$F27.A014L",
+                    "detailLevel": "E",
+                    "termType": "r",
+                    "acc": 0.9990226030349731
+                }
+            }
+        }
+    }
+}
+
+```
+
+</td>
+</tr>
+</table>
