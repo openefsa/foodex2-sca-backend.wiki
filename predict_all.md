@@ -15,8 +15,8 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 
 ```json
 {
-    "bt": {},
-    "cat": {
+    "BT": {},
+    "CAT": {
         "F04": {
             "code": "F04",
             "name": "ingred",
