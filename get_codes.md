@@ -51,3 +51,11 @@ The response contains a list of random FoodEx2 codes (from the unsure codes data
 </td>
 </tr>
 </table>
+
+
+<p align="right">
+   <a href="models">Next</a>
+</p>
+<p align="right">
+   <a href="post_feedback">Previous</a>
+</p>
