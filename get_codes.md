@@ -21,7 +21,7 @@ The response contains a list of random FoodEx2 codes (from the unsure codes data
 
 ```json
 {
-    'message': 'An error occurred while getting the codes please contact the administrator.'
+    "message": "An error occurred while getting the codes please contact the administrator."
 }
 ```
 
