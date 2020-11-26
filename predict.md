@@ -91,3 +91,11 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 </td>
 </tr>
 </table>
+
+
+<p align="right">
+   <a href="predict_all">Next</a>
+</p>
+<p align="right">
+   <a href="rest-apis">Previous</a>
+</p>
