@@ -1,0 +1,53 @@
+# Get_codes - Private API
+This API allows you to request, subject to valid authentication, FoodEx2 codes with low frequency and therefore low percentage of accuracy. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are  used to re-train the models.
+
+The response contains a list of random FoodEx2 codes (from the unsure codes dataset) and their interpretation in English (using MTX FoodEx2 11.2 catalogue).
+
+### Request type:
+* **POST**
+* **Content-type**: `application/json`
+* **x-access-token**: `secretkey`
+
+### Body parameters
+* **n**: number of codes requested
+
+<table>
+<tr>
+<td> Status </td> <td> Response </td>
+</tr>
+<tr>
+<td> Error </td>
+<td>
+
+```json
+{
+    'message': 'An error occurred while getting the codes please contact the administrator.'
+}
+```
+
+</td>
+</tr>
+<tr>
+<td> Accepted </td>
+<td>
+
+```json
+{
+    "26012": {
+        "fullCode": "A0BX9#F09.A0EVR$F09.A0EXH$F10.A077K$F28.A07MQ",
+        "fullDesc": "Fruit / vegetable juices and nectars # Fortification-agent . Dietary fibre $ Fortification-agent . Calcium $ Qualitative-info . Without added sugar $ Process . Dilution"
+    },
+    "38882": {
+        "fullCode": "A0F7X#F04.A046P",
+        "fullDesc": "Table-top sweeteners in tablets # Ingredient . Aspartame"
+    },
+    "492871": {
+        "fullCode": "A0F0V#F04.A001C$F04.A047E$F04.A02LZ$F10.A077J",
+        "fullDesc": "Porridge (ready to eat) # Ingredient . Rice and similar- $ Ingredient . Vanilla essence $ Ingredient . Cow milk, semi skimmed (half fat) $ Qualitative-info . With added sugar"
+    }
+}
+```
+
+</td>
+</tr>
+</table>
