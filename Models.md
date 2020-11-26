@@ -1,9 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 The FoodEx2 smart coding application is equipped with a series of machine learning models that can suggest a series of terms for each specific problem encountered on the FoodEx2 coding system. In particular, when coding in FoodEx2, three main problems are encounter as follows:
-1) Find the base term,
-2) Find the categories to enable,
-3) Find facets for each enabled category.
+1. Find the base term,
+2. Find the categories to enable,
+3. Find facets for each enabled category.
 
 For each model has been defined the base dataset, on which to train the model, and the problem or objective to solve. The base dataset, containing the historical records collected by EFSA, has been given as input to each model, each of which has created its own logic also taking into account the problem to be solved.
 
