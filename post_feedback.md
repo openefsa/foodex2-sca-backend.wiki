@@ -40,3 +40,11 @@ This API allows to post a  feedback containing the FoodEx2 code and its food des
 </td>
 </tr>
 </table>
+
+
+<p align="right">
+   <a href="get_codes">Next</a>
+</p>
+<p align="right">
+   <a href="predict_all">Previous</a>
+</p>
