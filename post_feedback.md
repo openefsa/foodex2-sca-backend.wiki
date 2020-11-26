@@ -6,7 +6,7 @@ This API allows to post a  feedback containing the FoodEx2 code and its food des
 * **Content-type**: `application/json`
 * **x-access-token**: `secretkey`
 
-### Parameters
+### Body parameters
 * **desc**: text in English which describe the FoodEx2 code provided
 * **code**: FoodEx2 code for the provided food description
 
@@ -20,7 +20,7 @@ This API allows to post a  feedback containing the FoodEx2 code and its food des
 
 ```json
 {
-    "message": "An error occured while sending the feedback please try the administrator."
+    "message": "An error occurred while sending the feedback please try the administrator."
 }
 
 ```
