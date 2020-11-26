@@ -53,3 +53,11 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 </td>
 </tr>
 </table>
+
+
+<p align="right">
+   <a href="post_feedback">Next</a>
+</p>
+<p align="right">
+   <a href="predict">Previous</a>
+</p>
