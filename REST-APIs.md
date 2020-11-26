@@ -9,7 +9,7 @@ The Foodex2 SCA backend displays two types of API groups:
 _Please note that since the tool is still in the testing phase, no official API namespace is provided, the information present may be changed frequently during the platform development process._
 
 <p align="right">
-   <a href="Models">Next</a>
+   <a href="predict">Predict</a>
 </p>
 <p align="right">
    <a href="Home">Previous</a>
