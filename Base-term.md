@@ -11,7 +11,8 @@ The base term model is in charge of suggesting a list of base terms starting fro
 * Type of model: SpaCy CNN text classifier (mutual exclusive);
 * Number of epochs: 10;
 * Train test split: 0.9;
-* Model accuracy: 87.38%.
+* Training accuracy: 87.38%;
+* Test accuracy: ?? %.
 
 
 <p align="right">
