@@ -10,7 +10,8 @@ The facet categories model has the task to suggest the categories that can be ac
 * Type of model: SpaCy CNN multi text classifier;
 * Number of epochs: 10;
 * Train test split: 0.9;
-* Model accuracy - precision: 98.13% - 90.1%.
+* Model training accuracy: 98.13%;
+* Model test accuracy: ?? %.
 
 
 <p align="right">
