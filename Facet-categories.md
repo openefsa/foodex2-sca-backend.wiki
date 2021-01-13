@@ -2,11 +2,14 @@
 
 The facet categories model has the task to suggest the categories that can be activated for the free text description given in input.
 
-## Technical details
+## Data 
+* Records: 633940;
+* Labels(facet categories): 27.
+
+
+## Model
 * Date of training (yyyy-mm-dd): 2020-09-10;
 * Model verion: 5;
-* Records: 633940;
-* Labels(facet categories): 27;
 * Type of model: SpaCy CNN multi text classifier;
 * Number of epochs: 10;
 * Train test split: 0.9;
