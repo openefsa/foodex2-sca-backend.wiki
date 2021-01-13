@@ -2,12 +2,14 @@
 
 The base term model is in charge of suggesting a list of base terms starting from the free text description given in input.
 
-## Technical details
-* Date of training (yyyy-mm-dd): 2020-09-09;
-* Model verion: 5;
+## Data
 * Records: 633940;
 * Labels(base terms): 2668;
-* Base terms hierarchies used: reporting/exposure;
+* Base terms hierarchies used: reporting/exposure.
+
+## Model
+* Date of training (yyyy-mm-dd): 2020-09-09;
+* Model verion: 5;
 * Type of model: SpaCy CNN text classifier (mutual exclusive);
 * Number of epochs: 10;
 * Train test split: 0.9;
