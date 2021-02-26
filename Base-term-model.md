@@ -38,6 +38,13 @@ Informations shown are:
 | Test accuracy* | ??% | ??% |
 | Environment | test | test |
 
+
+| Model version | Original Feature | Cleaned Feature | Label | FoodEx2 domain |
+| --- | --- | --- | --- | --- |
+| V5 | 633940 | ? | 2668 | Reporting and Exposure |
+| v6 | 1370690 | 139257 | ? | Reporting and Exposure |
+
+
 **_* Note that the test accuracy is not provided due to the unbalanced nature of the training data. This does not allow us, at the moment, to define a representative test dataset to be used for the evaluation of the final model._**
 
 ## Data distribution
