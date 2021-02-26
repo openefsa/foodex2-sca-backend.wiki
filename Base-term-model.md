@@ -46,7 +46,7 @@ The following horizontal bar graph shows the distribution of data for the latest
 * **y-axis**: number of samples for each label (maximum 1000 features are shown in the graph).
 
 <p align="center">
-    <img src="graphs/data_distribution/bt_distribution.png" alt="Image"/>
+    <img src="graphs/v6/data_distribution/bt_distribution.png" alt="Image"/>
 </p>
 
 ## Learning curves
@@ -55,7 +55,7 @@ The following multi-line graph shows the learning curves got from the evaluation
 * **y-axis**: percentage of accuracy for train/val at each epoch.
 
 <p align="center">
-    <img src="graphs/learning_curves/??.png" alt="Image"/>
+    <img src="graphs/v6/learning_curves/??.png" alt="Image"/>
 </p>
 
 
