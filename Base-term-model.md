@@ -39,8 +39,8 @@ Informations shown are:
 | Environment | test | test |
 
 
-| Model version | Original Feature | Cleaned Feature | Label | FoodEx2 domain |
-| --- | --- | --- | --- | --- |
+| Data | Original Feature | Cleaned Feature | Label | FoodEx2 domain |
+| :--- | :---: | :---: | :---: | :---: |
 | V5 | 633940 | ? | 2668 | Reporting and Exposure |
 | v6 | 1370690 | 139257 | ? | Reporting and Exposure |
 
