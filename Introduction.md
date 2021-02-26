@@ -1,4 +1,4 @@
-![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)5
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 
 The FoodEx2 Smart Coding Application is developed by EFSA (Data Unit) and aims to simplify and accelerate the coding process in FoodEx2 during the sampling phase. This application consists mainly of two parts: 
