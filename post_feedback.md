@@ -1,3 +1,7 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
+# &#9888; The following wiki is under update and therefore may be subject to changes until official release
+
 # Post_feedback - Private API
 This API allows to post a  feedback containing the FoodEx2 code and its food description (feedback collected are used to re-train the models).
 

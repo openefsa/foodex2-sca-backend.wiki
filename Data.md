@@ -1,5 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+# &#9888; The following wiki is under update and therefore may be subject to changes until official release
+
 The FoodEx2 smart coding application is equipped with a series of machine learning models that can suggest a series of terms for each specific problem encountered on the FoodEx2 coding system. 
 
 Each model has been trained with data coming from the EFSA's datawerehouse (containing all the data submitted by the data providers during repoting period). 

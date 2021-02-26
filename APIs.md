@@ -1,5 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+# &#9888; The following wiki is under update and therefore may be subject to changes until official release
+
 The following sections will technically describe the APIs available in FoodEx2 SCA, their requirements and how they can be used. The SCA FoodEx2 SCA backend uses Flask to expose its APIs, which are only able to return or accept JSON information using the `application/json` MIME type.
 
 The Foodex2 SCA backend displays two types of API groups:

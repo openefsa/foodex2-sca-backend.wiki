@@ -1,3 +1,7 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
+# &#9888; The following wiki is under update and therefore may be subject to changes until official release
+
 # Predict - Public API
 This API returns a list of suggested FoodEx2 codes for the given food description and the specified model.
 ### Request type:

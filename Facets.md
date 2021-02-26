@@ -1,5 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+# &#9888; The following wiki is under update and therefore may be subject to changes until official release
+
 The facet models have the task of suggesting facets starting from the free text given in input and the chosen facet category.
 
 ## Data

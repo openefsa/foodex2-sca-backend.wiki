@@ -1,3 +1,7 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
+# &#9888; The following wiki is under update and therefore may be subject to changes until official release
+
 # Get_codes - Private API
 This API allows you to request, subject to valid authentication, FoodEx2 codes with low frequency and therefore low percentage of accuracy. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are  used to re-train the models.
 
