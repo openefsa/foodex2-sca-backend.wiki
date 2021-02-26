@@ -10,11 +10,6 @@ The information shown are:
 * **FoodEx2 domain** : shows the FoodEx2 hierarchies to which the collected data belong;
 * **Date of publication** : date of model publication;
 
-| Data | Original Feature | Cleaned Feature | Label | FoodEx2 domain |
-| :--- | :---: | :---: | :---: | :---: |
-| V5 |  | ? |  | Reporting and Exposure |
-| v6 | |  | ? | Reporting and Exposure |
-
 | Model | V5 | V6 |
 | :--- | :---: | :---: |
 | Original Feature | 633940 | 1370690 |
