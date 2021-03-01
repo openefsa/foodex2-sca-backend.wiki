@@ -43,7 +43,7 @@ The following multi-line graph shows the learning curves got from the evaluation
 
 
 <p align="right">
-   <a href="Facet-categories">Next</a>
+   <a href="Facet-categories-model">Next</a>
 </p>
 <p align="right">
    <a href="Models">Previous</a>
