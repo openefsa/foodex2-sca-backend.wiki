@@ -62,7 +62,7 @@ The following multi-line graph shows the learning curves got from the evaluation
 * **y-axis**: percentage of accuracy for train/val at each epoch.
 
 <p align="center">
-    <img src="graphs/v6/learning_curves/??.png" alt="Image"/>
+    <img src="graphs/v6/learning_curves/bt_learning_curves.png" alt="Image"/>
 </p>
 
 
