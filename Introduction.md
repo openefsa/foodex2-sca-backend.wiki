@@ -10,5 +10,8 @@ _Please note that only the **back-end** is described in this wiki._
 
 
 <p align="right">
-   <a href="rest-apis">Next</a>
+   <a href="data">Next</a>
+</p>
+<p align="right">
+   <a href="home">Previous</a>
 </p>

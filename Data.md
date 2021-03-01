@@ -29,8 +29,8 @@ Once the original dataset has been cleaned all duplicate records are removed (fi
 
 
 <p align="right">
-   <a href="Base-term">Next</a>
+   <a href="base-term-data">Next</a>
 </p>
 <p align="right">
-   <a href="rest-apis">Previous</a>
+   <a href="introduction">Previous</a>
 </p>
