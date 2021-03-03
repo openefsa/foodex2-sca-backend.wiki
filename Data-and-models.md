@@ -43,5 +43,5 @@ The next pages will give additional information on each model used by FoodEx2 Sm
    <a href="base-term">Next</a>
 </p>
 <p align="right">
-   <a href="introduction">Previous</a>
+   <a href="Home">Previous</a>
 </p>
