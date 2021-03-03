@@ -7,13 +7,11 @@ The following section shows some of the most important information and the data 
 
 Information shown in the table below:
 * **Original feature** : number of FoodEx2 data extracted from DWH;
-* **Cleaned feature** : number of FoodEx2 records after applying cleaning process on original feature data;
 * **FoodEx2 domain** : shows the FoodEx2 hierarchies to which the collected data belong;
 
 | Model | V5 | V6 |
 | :--- | :---: | :---: |
 | Original Feature | 633940 | 1370690 |
-| Cleaned Feature | - | 220666 |
 | FoodEx2 domain | FoodEx2 facets categories | FoodEx2 facets categories |
 
 ## Data distribution
