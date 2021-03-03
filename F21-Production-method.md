@@ -3,24 +3,26 @@
 # &#9888; The following wiki is under update and therefore may be subject to changes until official release
 
 ## Data
-The following section shows some of the most important information related to the training dataset and the data distribution for the facets found in the _F02 Part nature_ category. 
+The following chapter shows some of the most important information and the data distribution regarding the training dataset.
 
 Information shown in the table below:
-* **Original feature** : number of FoodEx2 data extracted from DWH;
+* **Features** : number of FoodEx2 data extracted from DWH;
 * **FoodEx2 domain** : shows the FoodEx2 hierarchies to which the collected data belong;
 
 | Model | V6 |
 | :--- | :---: |
-| Original Feature | 1370690 |
-| FoodEx2 domain | F02 Part nature |
+| Features | 1370690 |
+| FoodEx2 domain | F21 Production-method |
 
 ## Data distribution
 The following horizontal bar graph shows the distribution of data for the latest available model. Note that the x- and y-axis views have been limited (to 30 labels and 1000 features respectively) due to the large amount of data contained.
-* **x-axis**: foodEx2 code label (maximum 30 labels are printed in the graph);
-* **y-axis**: number of samples for each label (maximum 1000 features are shown in the graph).
+* **Labels**: FoodEx2 code labels (maximum 30 labels are printed in the graph);
+* **Samples**: number of samples for each label (maximum 1000 features are shown in the graph);
+* **Total samples**: total number of distinct food descriptions and codes available in training dataset;
+* **Unique labels**: total numer of unique classes/labels found in the training dataset.
 
 <p align="center">
-    <img src="graphs/v6/data_distribution/F02_distribution.png" alt="Image"/>
+    <img src="graphs/v6/data_distribution/F21_distribution.png" alt="Image"/>
 </p>
 
 **Note that the _total samples_ in the legend, indicates the total number of rows after applying expansion by facet category (e.g. if a row contains 3 facet categories then it will be expanded over 3 rows with only one category as label).**
@@ -28,7 +30,7 @@ The following horizontal bar graph shows the distribution of data for the latest
 **Note that the class _"none"_ and its samples have been removed from the graph shown above. In addition, all records that have _"none"_ as a label will lower the probability of suggesting the remaining classes.**
 
 # Model
-The following section shows technical information about the model in charge of predicting FoodEx2 F02 part nature facets.
+The following section shows technical information about the model.
 
 Information shown in the table below:
 * **ML Framework** : machine learning framework or software library used for training the model;
@@ -49,14 +51,14 @@ For additional information on precision, recall and f-score refer to the followi
 | :--- | :---: |
 | Date of publication | ??-03-2021 |
 | ML Framework | Spacy |
-| Model architecture |Simple CNN |
+| Model architecture | Simple CNN |
 | Text classification type | multi-label |
 | Number of epochs | 20 |
 | Train/val split | 0.9/0.1 |
-| Val accuracy | 99.9% |
-| Val precision | 65.1% |
-| Val recall | 56.9% |
-| Val f-score | 60.7% |
+| Val accuracy | ??% |
+| Val precision | ??% |
+| Val recall | ??% |
+| Val f-score | ??% |
 | Test accuracy* | ??% |
 | Environment | test |
 
@@ -70,13 +72,13 @@ The following multi-line graph shows the learning curves got from the evaluation
 * **y-axis**: percentage of accuracy for train/val at each epoch.
 
 <p align="center">
-    <img src="graphs/v6/learning_curves/F02_learning_curves.png" alt="Image"/>
+    <img src="graphs/v6/learning_curves/F21_learning_curves.png" alt="Image"/>
 </p>
 
 
 <p align="right">
-   <a href="F03">Next</a>
+   <a href="F22-Preparation-production-place">Next</a>
 </p>
 <p align="right">
-   <a href="F01">Previous</a>
+   <a href="F20-Part-consumed-analysed">Previous</a>
 </p>

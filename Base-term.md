@@ -3,28 +3,30 @@
 # &#9888; The following wiki is under update and therefore may be subject to changes until official release
 
 # Data
-The following chapter shows some of the most important information and the data distribution for the base term training dataset. 
+The following chapter shows some of the most important information and the data distribution regarding the training dataset. 
 
 Information shown in the table below:
-* **Original feature** : number of FoodEx2 data extracted from DWH;
+* **Features** : number of FoodEx2 data extracted from DWH;
 * **FoodEx2 domain** : shows the FoodEx2 hierarchies to which the collected data belong;
 
 | Model | V5 | V6 |
 | :--- | :---: | :---: |
-| Original Feature | 633940 | 1370690 |
+| Features | 633940 | 1370690 |
 | FoodEx2 domain | Reporting and Exposure | Reporting and Exposure |
 
 ## Data distribution
 The following horizontal bar graph shows the distribution of data for the latest available model. Note that the x- and y-axis views have been limited (to 30 labels and 1000 features respectively) due to the large amount of data contained.
-* **x-axis**: foodEx2 code label (maximum 30 labels are printed in the graph);
-* **y-axis**: number of samples for each label (maximum 1000 features are shown in the graph).
+* **Labels**: FoodEx2 code labels (maximum 30 labels are printed in the graph);
+* **Samples**: number of samples for each label (maximum 1000 features are shown in the graph);
+* **Total samples**: total number of distinct food descriptions and codes available in training dataset;
+* **Unique labels**: total numer of unique classes/labels found in the training dataset.
 
 <p align="center">
     <img src="graphs/v6/data_distribution/bt_distribution.png" alt="Image"/>
 </p>
 
 # Model
-The following section shows technical information about the model in charge of predicting FoodEx2 base terms.
+The following section shows technical information about the model.
 
 Information shown in the table below:
 * **ML Framework** : machine learning framework or software library used for training the model;
