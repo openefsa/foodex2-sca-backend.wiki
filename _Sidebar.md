@@ -2,14 +2,12 @@
 
 * [Home](Home)
 * [Introduction](Introduction)
-* [Data](Data)
-  * [Base term](Base-term-data)
-  * [Facet Categories](Facet-categories-data)
-  * [Facets](Facets-data)
-* [Models](Models)
-  * [Base term](Base-term-model)
-  * [Facet Categories](Facet-categories-model)
-  * [Facets](Facets-models)
+* [Data and Models](Data-and-models)
+  * [Base term](Base-term)
+  * [Facet Categories](Facet-categories)
+  * [F01](F01)
+  * [F02](F02)
+<!--- 
 * [APIs](APIs)
   * [Public](public-apis)
      * [predict](predict)
@@ -18,4 +16,5 @@
      * [post_feedback](post_feedback)
      * [get_codes](get_codes)
 * [Official guideline](Official-guideline)
+--->
 * [FAQ](FAQ)

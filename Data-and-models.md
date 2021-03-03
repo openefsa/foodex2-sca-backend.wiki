@@ -4,6 +4,7 @@
 
 The FoodEx2 smart coding application is equipped with a series of machine learning models that can suggest a series of terms for each specific problem encountered on the FoodEx2 coding system. 
 
+# Data
 Each model has been trained with data coming from the EFSA's datawerehouse (containing all the data submitted by the data providers during repoting period). 
 
 This section explains the procedures used to create the dataset used to train the models.
@@ -13,7 +14,7 @@ The original dataset is composed of different records coming from the EFSA's Dat
 
 **_For additional information on this catalogue check the following [link](). Please note that the catalogue will be updated only when retraining the models._**
 
-EFSA's plan is to update the original dataset whenever new large amounts of data are submitted that could improve model's accuracy (refer to the [models](Models) section for more information).
+EFSA's plan is to update the original dataset whenever new large amounts of data are submitted that could improve model's accuracy (refer to the [models](#Models) section for more information).
 
 ## Training dataset
 Once the original dataset has built, various Natural Language Processing (NLP) techniques are applied to each record. The list below shows the most important methods applied:
@@ -25,11 +26,21 @@ Once the original dataset has built, various Natural Language Processing (NLP) t
 * Remove custom stop words;
 * Word lematise (removing tense and plural forms).
 
-Once the original dataset has been cleaned all duplicate records are removed (find [here](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/openefsa/foodex2-sca-backend/profile/cleaned_df_limit_to_20.html) additional information on the cleaned dataset). This is the final training dataset used for training the various models.
+Once the original dataset has been cleaned all duplicate records are removed. This is the final training dataset used for training the various models.
+
+# Models
+The FoodEx2 smart coding application is equipped with a series of machine learning models that can suggest a series of terms for each specific problem encountered on the FoodEx2 coding system. In particular, when coding in FoodEx2, three main problems are encounter as follows:
+1. Find the base term,
+2. Find the facet categories to enable,
+3. Find facets for each enabled category.
+
+For each model has been defined the base dataset, on which to train the model, and the problem or objective to solve.
+
+The next pages will give additional information on each model used by FoodEx2 Smart Coding Application.
 
 
 <p align="right">
-   <a href="base-term-data">Next</a>
+   <a href="base-term">Next</a>
 </p>
 <p align="right">
    <a href="introduction">Previous</a>
