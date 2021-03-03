@@ -6,6 +6,8 @@
   * [Facet Categories](Facet-categories)
   * [F01](F01)
   * [F02](F02)
+  * [F03](F03)
+  * [F04](F04)
 <!--- 
 * [APIs](APIs)
   * [Public](public-apis)
