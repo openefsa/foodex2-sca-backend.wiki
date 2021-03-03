@@ -1,7 +1,6 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
 * [Home](Home)
-* [Introduction](Introduction)
 * [Data and Models](Data-and-models)
   * [Base term](Base-term)
   * [Facet Categories](Facet-categories)
