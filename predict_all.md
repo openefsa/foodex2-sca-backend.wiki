@@ -27,7 +27,7 @@ This API returns a list of suggested FoodEx2 codes for each available model.
         "A02NH": {
             "termCode": "A02NH",
             "termExtendedName": "Yoghurt, cow milk, flavoured",
-            "termScopeNote": "The group includes any type of flavoured Yoghurt made from cow milk. Flavouring may be considered minor ingredient. The part consumed/analysed is by default the whole or a portion of it representing the observed heterogeneity.\u00a3https://en.wikipedia.org/wiki/Yogurt\u00a3https://www.google.co.uk/search?tbm=isch&q=Yoghurt, cow milk, flavoured",
+            "termScopeNote": "The group includes any type of...",
             "deprecated": 0,
             "scientificNames": null,
             "commonNames": null,
