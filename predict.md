@@ -3,18 +3,19 @@
 # &#9888; The following wiki is under update and therefore may be subject to changes until official release
 
 # Predict - Public API
-This API returns a list of suggested FoodEx2 codes for the given food description and the specified model.
+This API allows to obtain a series of FoodEx2 suggestions on a specific model required.
+
 ### Request type:
 * **GET**
 * **Content-type**: `application/json`
 
 ### Parameters
-* **text**: text in English which describe the food to codify in FoodEx2
-* **model**: model to query 
-  * **BT** : query baseterm model,
-  * **CAT**: query categories model,
-  * **F`xy`**: query facets in category (`x` between [0,3] - `y` between [1,9]) 
-* **threshold**: minimum percentage of accuracy (between [0,1]) each term has to have in order to be returned
+* **text**: description of the food to be coded in FoodEx2 (currently only English is accepted)
+* **model**: machine learning model to query. It is possible to select one of the following models:
+  * **BT** : base term model
+  * **CAT**: facet categories model
+  * **F`xy`**: facets in category (`x` between [0,3] - `y` between [1,9])
+* **threshold**: minimum accuracy (float value between [0,1]) that each suggested term must have
 
 <table>
 <tr>
@@ -26,7 +27,7 @@ This API returns a list of suggested FoodEx2 codes for the given food descriptio
 
 ```json
 {
-    "BT": {
+    "bt": {
         "A034R": {
             "termCode": "A034R",
             "termExtendedName": "Chocolate coated confectionery",

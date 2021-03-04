@@ -5,6 +5,8 @@
 # Post_feedback - Private API
 This API allows to post a  feedback containing the FoodEx2 code and its food description (feedback collected are used to re-train the models).
 
+**_Note that only the food description and its FoodEx2 code are stored._**
+
 ### Request type:
 * **POST**
 * **Content-type**: `application/json`

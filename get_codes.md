@@ -3,9 +3,9 @@
 # &#9888; The following wiki is under update and therefore may be subject to changes until official release
 
 # Get_codes - Private API
-This API allows you to request, subject to valid authentication, FoodEx2 codes with low frequency and therefore low percentage of accuracy. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are  used to re-train the models.
+This API allows you to request, subject to valid authentication, FoodEx2 codes which have few examples in the taining dataset. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are used to better balance the training dataset and hence re-train the models.
 
-The response contains a list of random FoodEx2 codes (from the unsure codes dataset) and their interpretation in English (using MTX FoodEx2 11.2 catalogue).
+The response contains a list of random FoodEx2 codes (from the _unsure_ codes dataset) and their interpretation in English (using MTX FoodEx2 catalogue).
 
 ### Request type:
 * **POST**
@@ -58,7 +58,7 @@ The response contains a list of random FoodEx2 codes (from the unsure codes data
 
 
 <p align="right">
-   <a href="models">Next</a>
+   <a href="official-guideline">Next</a>
 </p>
 <p align="right">
    <a href="post_feedback">Previous</a>

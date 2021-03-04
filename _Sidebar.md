@@ -32,7 +32,6 @@
   * [F31 Animal-age-class](F31-Animal-age-class)
   * [F32 Gender](F32-Gender)
   * [F33 Legislative-classes](F33-Legislative-classes)
-<!--- 
 * [APIs](APIs)
   * [Public](public-apis)
      * [predict](predict)
@@ -41,5 +40,4 @@
      * [post_feedback](post_feedback)
      * [get_codes](get_codes)
 * [Official guideline](Official-guideline)
---->
 * [FAQ](FAQ)
