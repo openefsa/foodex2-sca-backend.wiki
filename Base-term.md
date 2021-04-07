@@ -15,7 +15,7 @@ Information shown in the table below:
 | FoodEx2 domain | Exposure | Exposure | Exposure |
 
 ## Data distribution
-The following horizontal bar graph shows the distribution of data for the latest available model. Note that the x- and y-axis views have been limited (to 30 labels and 1000 features respectively) due to the large amount of data contained.
+The following bar graph shows the distribution of data for the latest available model. Note that the x- and y-axis views have been limited (to 30 labels and 1000 features respectively) due to the large amount of data contained.
 * **Labels**: FoodEx2 code labels (maximum 30 labels are printed in the graph);
 * **Samples**: number of samples for each label (maximum 1000 features are shown in the graph);
 * **Total samples**: total number of distinct food descriptions and codes available in training dataset;
