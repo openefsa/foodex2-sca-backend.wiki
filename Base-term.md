@@ -9,10 +9,10 @@ Information shown in the table below:
 * **Features** : number of FoodEx2 data extracted from DWH;
 * **FoodEx2 domain** : shows the FoodEx2 hierarchies to which the collected data belong;
 
-| Model | V5 | V6 |
-| :--- | :---: | :---: |
-| Features | 633940 | 1370690 |
-| FoodEx2 domain | Reporting and Exposure | Reporting and Exposure |
+| / | v.1.0.0 (V5 test) | v.1.0.1 (V6 test) | v.1.0.2 |
+| :--- | :---: | :---: | :---: |
+| Features | 633940 | 1370690 | 1588981 |
+| FoodEx2 domain | Exposure | Exposure | Exposure |
 
 ## Data distribution
 The following horizontal bar graph shows the distribution of data for the latest available model. Note that the x- and y-axis views have been limited (to 30 labels and 1000 features respectively) due to the large amount of data contained.
@@ -39,18 +39,18 @@ Information shown in the table below:
 * **Test accuracy** : accuracy against unseen data using custom top-N evaluation method;
 * **Environment** : environment on which the model has been released.
 
-| Model | V5 | V6 |
-| :--- | :---: | :---: |
-| Date of publication | 1-10-2020 | ??-03-2021 |
-| ML Framework | Spacy | Spacy |
-| Model architecture | Simple CNN | Simple CNN |
-| Text classification type | single-label | single-label |
-| Number of epochs | 20 | 20 |
-| Train/validation split | 0.9/0.1 | 0.9/0.1 |
-| Top-10 train/val accuracy | ??% / ??% | ??% / ??% |
-| Train/validation accuracy | 87.38%/??% | ??%/??% |
-| Test accuracy* | ??% | ??% |
-| Environment | test | test |
+| / | v.1.0.0 (V5 test) | v.1.0.1 (V6 test) | v.1.0.2 |
+| :--- | :---: | :---: | :---: |
+| Date of creation | N/A | N/A | 28-03-2021 |
+| Date of publication | 1-10-2020 | N/A | ??-04-2021 |
+| ML Framework | Spacy | Spacy | Spacy |
+| Model architecture | Simple CNN | Simple CNN | Simple CNN |
+| Text classification type | single-label | single-label | single-label |
+| Number of epochs | 20 | 20 | 30 |
+| Train/validation split | 0.9/0.1 | 0.9/0.1 | 0.9/0.1 |
+| Top-10 train/val accuracy | N/A | N/A | ??% |
+| Train/validation accuracy | N/A | N/A | 79% |
+| Test accuracy* | N/A | N/A | N/A |
 
 
 ***_Note that the test accuracy is not provided due to the unbalanced nature of the training data. This does not allow us, at the moment, to define a representative test dataset to be used for the evaluation of the final model._**
