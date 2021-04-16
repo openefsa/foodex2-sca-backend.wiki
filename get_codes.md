@@ -1,7 +1,5 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-# &#9888; The following wiki is under update and therefore may be subject to changes until official release
-
 # Get_codes - Private API
 This API allows you to request, subject to valid authentication, FoodEx2 codes which have few examples in the taining dataset. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are used to better balance the training dataset and hence re-train the models.
 
