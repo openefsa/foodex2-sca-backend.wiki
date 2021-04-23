@@ -13,39 +13,38 @@ For each model has been defined the base dataset, on which to train the model, a
 * Machine Learning Framework: Spacy
 * Model architecture: Simple CNN
 
-| name | version | textcat type | epochs | train/val split | score | top-10 accuracy* | test accuracy** |
+| name | textcat type | train/val split | version | epochs | score | top-10 accuracy* | test accuracy** |
 | :--- | :---: | :---: | :---: | :---: | :---: |:---: |:---: |
-| BT |  11.1 | single-label | 30 | 0.9/0.1 | 80% | 95.23% | N/A | 
-| CAT |  11.1 | multi-label | 30 | 0.9/0.1 | 71% | 76.51% | N/A |
-| F01 |  11.1 | multi-label | 21 | 0.9/0.1 | 41% | 58.67% | N/A |
-| F02 |  11.1 | multi-label | 19 | 0.9/0.1 | 58% | 90.58% | N/A |
-| F03 |  11.1 | multi-label | 28 | 0.9/0.1 | 85% | 93.16% | N/A |
-| F04 |  11.1 | multi-label | 30 | 0.9/0.1 | 58% | 51.52% | N/A |
-| F06 |  11.1 | multi-label | 21 | 0.9/0.1 | 67% | 89.78% | N/A |
-| F07 |  11.1 | multi-label | 27 | 0.9/0.1 | 57% | 75.37% | N/A |
-| F08 |  11.1 | multi-label | 30 | 0.9/0.1 | 54% | 91.46% | N/A |
-| F09 |  11.1 | multi-label | 27 | 0.9/0.1 | 65% | 66.32% | N/A |
-| F10 |  11.1 | multi-label | 30 | 0.9/0.1 | 70% | 88.88% | N/A |
-| F11 |  11.1 | multi-label | 1 | 0.9/0.1 | 28% | 16.60% | N/A |
-| F12 |  11.1 | multi-label | 1 | 0.9/0.1 | 24% | 37.24% | N/A |
-| F17 |  11.1 | multi-label | 30 | 0.9/0.1 | 84% | 91.24% | N/A |
-| F18 |  11.1 | multi-label | 30 | 0.9/0.1 | 94% | 98.31% | N/A |
-| F19 |  11.1 | multi-label | 30 | 0.9/0.1 | 76% | 96.06% | N/A |
-| F20 |  11.1 | multi-label | 27 | 0.9/0.1 | 59% | 93.31% | N/A |
-| F21 |  11.1 | multi-label | 22 | 0.9/0.1 | 65% | 95.95% | N/A |
-| F22 |  11.1 | multi-label | 29 | 0.9/0.1 | 83% | 97.46% | N/A |
-| F23 |  11.1 | multi-label | 24 | 0.9/0.1 | 87% | 99.46% | N/A |
-| F24 |  11.1 | multi-label | 30 | 0.9/0.1 | 97% | 99.52% | N/A |
-| F24 |  11.1 | multi-label | 30 | 0.9/0.1 | 97% | 99.52% | N/A |
-| F25 |  11.1 | multi-label | 18 | 0.9/0.1 | 100% | 100.52% | N/A |
-| F26 |  11.1 | multi-label | 30 | 0.9/0.1 | 99% | 99.64% | N/A |
-| F27 |  11.1 | multi-label | 29 | 0.9/0.1 | 49% | 71.51% | N/A |
-| F28 |  11.1 | multi-label | 30 | 0.9/0.1 | 72% | 80.96% | N/A |
-| F29 |  11.1 | multi-label | N/A | 0.9/0.1 | N/A | N/A | N/A |
-| F30 |  11.1 | multi-label | N/A | 0.9/0.1 | N/A | N/A | N/A |
-| F31 |  11.1 | multi-label | 30 | 0.9/0.1 | 98% | 98.54% | N/A |
-| F32 |  11.1 | multi-label | 28 | 0.9/0.1 | 100% | 100% | N/A |
-| F33 |  11.1 | multi-label | 18 | 0.9/0.1 | 52% | 79.93% | N/A |
+| BT | single-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 80%<br>7x% | 95.23%<br>95.14% | N/A | 
+| CAT |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 71%<br>7x% | 76.51%<br>76.44% | N/A |
+| F01 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 21<br>16 | 41%<br>3x% | 58.67%<br>58.43% | N/A |
+| F02 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 19<br>30 | 58%<br>5x% | 90.58%<br>89.17% | N/A |
+| F03 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 28<br>30 | 85%<br>8x% | 93.16%<br>92.84% | N/A |
+| F04 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 58%<br>56% | 51.52%<br>51.47% | N/A |
+| F06 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 21<br>21 | 67%<br>67% | 89.78%<br>86.63% | N/A |
+| F07 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 27<br>27 | 57%<br>57% | 75.37%<br>73.78% | N/A |
+| F08 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 54%<br>63% | 91.46%<br>93.78% | N/A |
+| F09 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 27<br>27 | 65%<br>65% | 66.32%<br>66.9% | N/A |
+| F10 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 70%<br>73% | 88.88%<br>89.47% | N/A |
+| F11 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 1<br>1 | 28%<br>25% | 16.60%<br>9.58% | N/A |
+| F12 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 1<br>1 | 24%<br>35% | 37.24%<br>35.86% | N/A |
+| F17 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 84%<br>77% | 91.24%<br>90.82% | N/A |
+| F18 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 94%<br>91% | 98.31%<br>97.47% | N/A |
+| F19 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>29 | 76%<br>71% | 96.06%<br>95.41% | N/A |
+| F20 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 27<br>27 | 59%<br>50% | 93.31%<br>90.48% | N/A |
+| F21 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 22<br>22 | 65%<br>78% | 95.95%<br>97.06% | N/A |
+| F22 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 29<br>29 | 83%<br>76% | 97.46%<br>97.35% | N/A |
+| F23 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 24<br>24 | 87%<br>84% | 99.46%<br>99.3% | N/A |
+| F24 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 97%<br>90% | 99.52%<br>99.52% | N/A |
+| F25 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 18<br>18 | 100%<br>100% | 100%<br>100% | N/A |
+| F26 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 99%<br>99% | 99.64%<br>99.60% | N/A |
+| F27 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 29<br>29 | 49%<br>47% | 71.51%<br>70.82% | N/A |
+| F28 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 72%<br>71% | 80.96%<br>81.81% | N/A |
+| F29 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | N/A | N/A | N/A | N/A |
+| F30 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | N/A | N/A | N/A | N/A |
+| F31 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>22 | 98%<br>95% | 98.54%<br>98.81% | N/A |
+| F32 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 28<br>21 | 100%<br>99% | 100%<br>99.73% | N/A |
+| F33 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 18<br>17 | 52%<br>60% | 79.93%<br>85.3% | N/A |
 
 _* **top-10 accuracy** refers to the accuracy value returned by a custom evaluation which attribute a score based on the position of the gold value among the top 10 predictions returned by the model. This value is currently calculated using the validation dataset._
 
