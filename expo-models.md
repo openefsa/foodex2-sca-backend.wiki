@@ -15,11 +15,11 @@ For each model has been defined the base dataset, on which to train the model, a
 
 | name | textcat type | train/val split | version | epochs | score | top-10 accuracy* | test accuracy** |
 | :--- | :---: | :---: | :---: | :---: | :---: |:---: |:---: |
-| BT | single-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 80%<br>7x% | 95.23%<br>95.14% | N/A | 
-| CAT |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 71%<br>7x% | 76.51%<br>76.44% | N/A |
-| F01 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 21<br>16 | 41%<br>3x% | 58.67%<br>58.43% | N/A |
-| F02 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 19<br>30 | 58%<br>5x% | 90.58%<br>89.17% | N/A |
-| F03 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 28<br>30 | 85%<br>8x% | 93.16%<br>92.84% | N/A |
+| BT | single-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 80%<br>77% | 95.23%<br>95.14% | N/A | 
+| CAT |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 71%<br>71% | 76.51%<br>76.44% | N/A |
+| F01 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 21<br>16 | 41%<br>34% | 58.67%<br>58.43% | N/A |
+| F02 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 19<br>30 | 58%<br>52% | 90.58%<br>89.17% | N/A |
+| F03 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 28<br>30 | 85%<br>87% | 93.16%<br>92.84% | N/A |
 | F04 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 30<br>30 | 58%<br>56% | 51.52%<br>51.47% | N/A |
 | F06 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 21<br>21 | 67%<br>67% | 89.78%<br>86.63% | N/A |
 | F07 |  multi-label | 0.9/0.1 | 11.1<br>11.2 | 27<br>27 | 57%<br>57% | 75.37%<br>73.78% | N/A |
