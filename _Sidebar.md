@@ -3,7 +3,7 @@
 * [Home](Home)
 * [Requirements](requirements)
 * [FoodEx2 domains](domains)
-  * [Exposuere](expo)
+  * [Exposure](expo)
     * [Data](expo-data)
     * [Models](expo-models)
 * [APIs](APIs)
