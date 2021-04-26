@@ -1,6 +1,5 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-# Predict - Public API
 This API allows to obtain a series of FoodEx2 suggestions on a specific model required.
 
 ### Request type:

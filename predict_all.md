@@ -1,6 +1,5 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-# Predict_all - Public API
 This API returns a list of suggested FoodEx2 codes for each available model.
 
 ## Request details:

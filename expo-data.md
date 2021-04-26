@@ -2,7 +2,7 @@
 
 The following section describe the data used for training the FoodEx2 Exposure models.
 
-## Training dataset
+### Training dataset
 Once the original dataset has built, various Natural Language Processing (NLP) functions are applied to each record. The list below shows the most important methods applied:
 * Normalise and lower case;
 * Verify the correctness of the FoodEx2 codes (simple and compound);
@@ -22,7 +22,7 @@ Once the original dataset has been cleaned all duplicate records are removed. Th
 | :--- | :---: | :---: | :---: |
 | v.1.3 | exposure | 1588981 | 302265 |
 
-# Training dataset per model
+### Training dataset per model
 The following table summarise information about the training dataset for each model:
 * **name** : model's name,
 * **version** : version of the training data and model,

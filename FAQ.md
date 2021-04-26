@@ -29,5 +29,5 @@ Currently the exposure hierarchy is the one covered by the tool. In the coming m
 
 
 <p align="right">
-   <a href="Official-guideline">Previous</a>
+   <a href="get_codes">Previous</a>
 </p>

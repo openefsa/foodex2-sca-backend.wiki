@@ -1,6 +1,5 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-# Get_codes - Private API
 This API allows you to request, subject to valid authentication, FoodEx2 codes which have few examples in the taining dataset. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are used to better balance the training dataset and hence re-train the models.
 
 The response contains a list of random FoodEx2 codes (from the _unsure_ codes dataset) and their interpretation in English (using MTX FoodEx2 catalogue).
@@ -56,7 +55,7 @@ The response contains a list of random FoodEx2 codes (from the _unsure_ codes da
 
 
 <p align="right">
-   <a href="official-guideline">Next</a>
+   <a href="faq">Next</a>
 </p>
 <p align="right">
    <a href="post_feedback">Previous</a>
