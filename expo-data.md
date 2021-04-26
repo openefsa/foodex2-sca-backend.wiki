@@ -28,7 +28,7 @@ The following table summarise information about the training dataset for each mo
 * **version** : version of the training data and model,
 * **training features** : number of records used for training the model,
 * **classes** : number of FoodEx2 terms (also called classes) covered in the domain model (the total number of terms is extracted from latest catalogue version where the reportable flag is set to 1). 
-Plots on the latest models data distribution are available at the following [link](graphs/v11.1<br>v11.2/data_distribution/).
+Plots on the latest models data distribution are available at the following [link](graphs/v11.2/).
 
 | short name | name | version | training features | classes |
 | :--- | :--- |:--- | :---: | :---: |
