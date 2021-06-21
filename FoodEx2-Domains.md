@@ -6,7 +6,7 @@ In the following subsections it is possible to find more information for each do
 
 
 <p align="right">
-   <a href="expo">Next</a>
+   <a href="exposure">Next</a>
 </p>
 <p align="right">
    <a href="requirements">Previous</a>

@@ -14,5 +14,5 @@ Additional information about the data used and the model metrics will be present
    <a href="expo-data">Next</a>
 </p>
 <p align="right">
-   <a href="domains">Previous</a>
+   <a href="foodex2-domains">Previous</a>
 </p>

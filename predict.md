@@ -22,7 +22,8 @@ This API allows to obtain FoodEx2 code suggestion(s).
 <td> Example </td> <td> Response </td>
 </tr>
 <tr>
-<td> https://efsa-ai-prototypes.westeurope.cloudapp.azure.com/foodexwebcomponentbackend/<br>predict?<br>desc=yogurt%20con%20fragole<br>&thld=50<br>&lang=it<br>&model=BT </td>
+<td> https://efsa-ai-prototypes.westeurope.cloudapp.azure.com/
+<br>foodexwebcomponentbackend/<br>predict?<br>desc=yogurt%20con%20fragole<br>&thld=50<br>&lang=it<br>&model=BT </td>
 <td>
 
 ```json
@@ -48,7 +49,8 @@ This API allows to obtain FoodEx2 code suggestion(s).
 </td>
 </tr>
 <tr>
-<td> https://efsa-ai-prototypes.westeurope.cloudapp.azure.com/foodexwebcomponentbackend/<br>predict?<br>desc=yogurt%20con%20fragole<br>&thld=20<br>&lang=it<br>&smartAcc=true </td>
+<td> https://efsa-ai-prototypes.westeurope.cloudapp.azure.com/
+<br>foodexwebcomponentbackend/<br>predict?<br>desc=yogurt%20con%20fragole<br>&thld=20<br>&lang=it<br>&smartAcc=true </td>
 <td>
 
 ```json
@@ -116,5 +118,5 @@ This API allows to obtain FoodEx2 code suggestion(s).
    <a href="private-apis">Next</a>
 </p>
 <p align="right">
-   <a href="public">Previous</a>
+   <a href="public-apis">Previous</a>
 </p>

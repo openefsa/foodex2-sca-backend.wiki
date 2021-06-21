@@ -9,8 +9,8 @@ The Foodex2 SCA backend exposes two types of API groups:
 _Please note that the information presented in the next sections may changed frequently based on the needs of EFSA and/or the data providers._
 
 <p align="right">
-   <a href="predict">Next</a>
+   <a href="public-apis">Next</a>
 </p>
 <p align="right">
-   <a href="Home">Previous</a>
+   <a href="expo-models">Previous</a>
 </p>

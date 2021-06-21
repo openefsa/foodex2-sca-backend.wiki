@@ -1,9 +1,9 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
 * [Home](Home)
-* [Requirements](requirements)
-* [FoodEx2 domains](domains)
-  * [Exposure](expo)
+* [Requirements](Requirements)
+* [FoodEx2 domains](FoodEx2-Domains)
+  * [Exposure](Exposure)
     * [Data](expo-data)
     * [Models](expo-models)
 * [APIs](APIs)
