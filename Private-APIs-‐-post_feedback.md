@@ -47,7 +47,7 @@ This API allows to send feedback containing the FoodEx2 code and its food descri
 
 
 <p align="right">
-   <a href="get_codes">Next</a>
+   <a href="Private-APIs-‐-get_codes">Next</a>
 </p>
 <p align="right">
    <a href="private-apis">Previous</a>
