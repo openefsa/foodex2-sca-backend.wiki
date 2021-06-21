@@ -5,7 +5,7 @@ The private APIs allow external applications to interface with the FoodEx2 SCA b
 _Note that these type of APIs can only accept JSON POST requests with credentials in the authorization field._
 
 <p align="right">
-   <a href="post_feedback">Next</a>
+   <a href="Private-APIs-‐-post_feedback">Next</a>
 </p>
 <p align="right">
    <a href="predict">Previous</a>
