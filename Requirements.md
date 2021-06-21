@@ -1,8 +1,9 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-* **EFSA account**: Create an EFSA account which would allow you to access the FoodEx2 SCA application,
-* **Chromium base browser**: Use a Chromium base browser (e.g. Chrome),
-* **Internet connection**: Required to allow the software to scan for updates and to connect with EFSA’s catalogues.
+* **Smart device**: a computer, tablet or smartphone
+* **Compatible browser**: full compatibility is ensured with Chrome, Brave and Firefox browsers
+* **R4EU Account**: an existing EFSA/Google account or a new account on R4EU (access available [here](https://r4eu.efsa.europa.eu/))
+* **Internet** connection: required to access the platform.
 
 
 <p align="right">
