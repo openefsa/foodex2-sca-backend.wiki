@@ -8,5 +8,5 @@ _Note that these type of APIs can only accept JSON POST requests with credential
    <a href="Private-APIs-‐-post_feedback">Next</a>
 </p>
 <p align="right">
-   <a href="predict">Previous</a>
+   <a href="Public-APIs-‐-predict">Previous</a>
 </p>
