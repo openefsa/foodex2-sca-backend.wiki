@@ -70,5 +70,5 @@ _Click on the short name link to see the plot of the data distribution for that 
    <a href="Exposure---models">Next</a>
 </p>
 <p align="right">
-   <a href="expo">Previous</a>
+   <a href="exposure">Previous</a>
 </p>
