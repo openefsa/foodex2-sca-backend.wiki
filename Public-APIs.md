@@ -5,7 +5,7 @@ The public APIs allow external applications to interface with the FoodEx2 SCA ba
 _Note that these APIs do not require any authentication information in the HTTP header._
 
 <p align="right">
-   <a href="Public-APIs---predict">Next</a>
+   <a href="Public-APIs-‐-predict">Next</a>
 </p>
 <p align="right">
    <a href="apis">Previous</a>
