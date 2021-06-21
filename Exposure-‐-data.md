@@ -67,7 +67,7 @@ _Click on the short name link to see the plot of the data distribution for that 
 | [F33](graphs/v11.3/F33_dist.png) | Legislative-classes | 11.1<br>11.2<br>11.3 | 2710<br>2786<br>8869 | 44/260<br>48/260<br>128/260 |
 
 <p align="right">
-   <a href="Exposure---models">Next</a>
+   <a href="Exposure-‐-models">Next</a>
 </p>
 <p align="right">
    <a href="exposure">Previous</a>
