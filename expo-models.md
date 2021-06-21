@@ -1,14 +1,14 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-The FoodEx2 smart coding application is equipped with a series of machine learning models that can suggest a series of terms for each specific problem encountered on the FoodEx2 coding system. In particular, when coding in FoodEx2, three main problems are encounter as follows:
+The FoodEx2 smart coding application is equipped with a series of machine learning models that can suggest terms for each specific problem encountered during the coding in FoodEx2. In particular, three main problems are encounter as follows:
 1. Find the base term,
 2. Find the facet categories to enable,
 3. Find facets for each enabled category.
 
 For each model has been defined the base dataset, on which to train the model, and the problem or objective to solve. Below additional information related with the models released:
 
-* Machine Learning Framework: Spacy
-* Model architecture: Simple CNN
+* **Machine Learning Framework**: Spacy
+* **Model architecture**: Simple CNN
 
 | name | textcat type | train/val split | version | date of<br>publication | epochs | val score | top-3 test accuracy* |
 | :--- | :---: | :---: | :---: | :---: | :---: |:---: |:---: |

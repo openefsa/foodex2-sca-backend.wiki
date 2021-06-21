@@ -1,6 +1,5 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-# &#9888; The following wiki is under update and therefore may be subject to changes until official release
 
 ## The FoodEx2 SCA web site is not reachable, how can I solve this?
 Please ensure that your handset is able to request connections to external websites. You may verify this by simply accessing the application with a mobile phone using your mobile data plan.

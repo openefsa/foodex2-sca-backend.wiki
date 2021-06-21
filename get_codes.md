@@ -1,6 +1,6 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-This API allows you to request, subject to valid authentication, FoodEx2 codes which have few examples in the taining dataset. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are used to better balance the training dataset and hence re-train the models.
+This API allows to request, subject to valid authentication, FoodEx2 codes which have few examples in the taining dataset. These codes can be improved by [posting feedbacks](post_feedback) (e.g. from frontend). The feedback collected are used to better balance the training dataset and hence re-train the models.
 
 The response contains a list of random FoodEx2 codes (from the _unsure_ codes dataset) and their interpretation in English (using MTX FoodEx2 catalogue).
 
@@ -10,7 +10,7 @@ The response contains a list of random FoodEx2 codes (from the _unsure_ codes da
 * **x-access-token**: `secretkey`
 
 ### Body parameters
-* **n**: number of codes requested
+* **n**: number of codes requested (integer value between [1, 100])
 
 <table>
 <tr>
@@ -21,6 +21,10 @@ The response contains a list of random FoodEx2 codes (from the _unsure_ codes da
 <td>
 
 ```json
+{
+    "message": "Sorry can return only a minimum of one and a maximum of 100 FoodEx2 codes. Try again."
+}
+
 {
     "message": "An error occurred while getting the codes please contact the administrator."
 }
@@ -55,7 +59,7 @@ The response contains a list of random FoodEx2 codes (from the _unsure_ codes da
 
 
 <p align="right">
-   <a href="faq">Next</a>
+   <a href="official-guideline">Next</a>
 </p>
 <p align="right">
    <a href="post_feedback">Previous</a>

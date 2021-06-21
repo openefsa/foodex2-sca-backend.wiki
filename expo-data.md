@@ -1,16 +1,16 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-The following section describe the data used for training the FoodEx2 Exposure models.
+This page describes the data used for training the FoodEx2 Exposure models.
 
 ### Training dataset
-Once the original dataset has built, various Natural Language Processing (NLP) functions are applied to each record. The list below shows the most important methods applied:
-* Normalise and lower case;
-* Verify the correctness of the FoodEx2 codes (simple and compound);
-* Clean special characters and punctuation unnecessary for the analysis;
-* Remove duplicate words;
-* Remove custom sentences (e.g. sentences introduced by data collection tools);
-* Remove custom stop words;
-* Word lematise (removing tense and plural forms).
+Once the source dataset is constructed, various Natural Language Processing (NLP) functions are applied to each record. The list below shows the most important methods applied:
+* Normalization and lower case,
+* Verify the correctness of the FoodEx2 codes (simple and compound),
+* Clean special characters and punctuation unnecessary for the analysis,
+* Remove duplicate words,
+* Remove custom sentences (e.g. sentences introduced by data collection tools),
+* Remove custom stop words,
+* Word lemmatization (remove tense and plural forms).
 
 Once the original dataset has been cleaned all duplicate records are removed. This is the final training dataset used for training the various models. The following table summarise information about the training dataset:
 * **version** : training dataset and models version,

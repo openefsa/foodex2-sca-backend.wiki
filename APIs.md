@@ -6,7 +6,7 @@ The Foodex2 SCA backend exposes two types of API groups:
 * **Public APIs**: this type of API accepts any JSON request (with no permission field in the HTTP header);
 * **Private API**: this type of API can only accept JSON requests with credentials in the authorization field.
 
-_Please note that since the tool is under development and testing phase, no official API namespace is provided, the information present may be changed frequently during the platform implementation process._
+_Please note that the information presented in the next sections may changed frequently based on the needs of EFSA and/or the data providers._
 
 <p align="right">
    <a href="predict">Next</a>

@@ -1,8 +1,8 @@
 ![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
 
-This API allows to post a  feedback containing the FoodEx2 code and its food description (feedback collected are used to re-train the models).
+This API allows to send feedback containing the FoodEx2 code and its food description (the collected feedback is used to better balance and/or add new data to the training dataset).
 
-**_Note that only the food description and its FoodEx2 code are stored._**
+**_Note that no user information is stored aside for the provided food description and its FoodEx2 code._**
 
 ### Request type:
 * **POST**
@@ -10,9 +10,9 @@ This API allows to post a  feedback containing the FoodEx2 code and its food des
 * **x-access-token**: `secretkey`
 
 ### Body parameters
-* **desc**: text in English which describe the FoodEx2 code provided
+* **desc**: description of the food to be coded
+* **lang**: language used for describing a particular food (if non-English language is chosen the tool will automatically translate it to English)
 * **code**: FoodEx2 code for the provided food description
-* **lang**: Input original language
 
 <table>
 <tr>
@@ -50,5 +50,5 @@ This API allows to post a  feedback containing the FoodEx2 code and its food des
    <a href="get_codes">Next</a>
 </p>
 <p align="right">
-   <a href="predict_all">Previous</a>
+   <a href="private-apis">Previous</a>
 </p>
