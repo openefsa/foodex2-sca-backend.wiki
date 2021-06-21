@@ -62,5 +62,5 @@ The response contains a list of random FoodEx2 codes (from the _unsure_ codes da
    <a href="official-guideline">Next</a>
 </p>
 <p align="right">
-   <a href="post_feedback">Previous</a>
+   <a href="Private-APIs-‐-post_feedback">Previous</a>
 </p>
