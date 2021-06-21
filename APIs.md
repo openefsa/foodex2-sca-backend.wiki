@@ -12,5 +12,5 @@ _Please note that the information presented in the next sections may changed fre
    <a href="public-apis">Next</a>
 </p>
 <p align="right">
-   <a href="Exposure---models">Previous</a>
+   <a href="Exposure-‐-models">Previous</a>
 </p>
