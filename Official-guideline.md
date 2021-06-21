@@ -7,5 +7,5 @@
    <a href="FAQ">Next</a>
 </p>
 <p align="right">
-   <a href="get_codes">Previous</a>
+   <a href="Private-APIs-‐-get_codes">Previous</a>
 </p>
