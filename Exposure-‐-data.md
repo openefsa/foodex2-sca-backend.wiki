@@ -22,7 +22,7 @@ Once the original dataset has been cleaned all duplicate records are removed. Th
 | :--- | :---: | :---: | :---: |
 | v.11.1 | exposure | n.a. | n.a. |
 | v.11.2 | exposure | 374410 | 302265 |
-| v.11.3 | exposure | 416290 | 388392 |
+| v.11.3 | exposure | 416290 | 388371 |
 
 ### Training dataset per model
 The following table summarise information about the training dataset for each model:
@@ -36,7 +36,7 @@ _Click on the short name link to see the plot of the data distribution for that 
 | short name | name | version | training features | classes |
 | :--- | :--- |:--- | :---: | :---: |
 | [BT](graphs/v11.3/BT_dist.png) | Base term | 11.1<br>11.2<br>11.3 | 222329<br>223481<br>284882 | 2325/4367<br>2468/4367<br>2664/4367 |
-| [CAT](graphs/v11.3/CAT_dist.png) | Facet category | 11.1<br>11.2<br>11.3 | 348286<br>352738<br>451243 | 26/30<br>28/30<br>30/30 |
+| [CAT](graphs/v11.3/CAT_dist.png) | Facet category | 11.1<br>11.2<br>11.3 | 348286<br>352738<br>451196 | 26/28<br>28/28<br>28/28 |
 | [F01](graphs/v11.3/F01_dist.png) | Source | 11.1<br>11.2<br>11.3 | 1796<br>2417<br>2832 | 172/19744<br>209/19744<br>280/19744 |
 | [F02](graphs/v11.3/F02_dist.png) | Part-nature |v11.1<br>v11.2 | 3056<br>3600<br>3323 | 57/513<br>69/513<br>90/513 |
 | [F03](graphs/v11.3/F03_dist.png) | Physical-state | 11.1<br>11.2<br>11.3 | 23915<br>24126<br>27088 | 22/23<br>22/23<br>22/30 |
@@ -59,7 +59,7 @@ _Click on the short name link to see the plot of the data distribution for that 
 | [F25](graphs/v11.3/F25_dist.png) | Risky-Ingredient | 11.1<br>11.2<br>11.3 | 1317<br>1317<br>1398 | 2/6<br>2/6<br>2/6 |
 | [F26](graphs/v11.3/F26_dist.png) | Generic-term | 11.1<br>11.2<br>11.3 | 17547<br>18030<br>25868 | 2/2<br>2/2<br>2/2 |
 | [F27](graphs/v11.3/F27_dist.png) | Source-commodities | 11.1<br>11.2<br>11.3 | 13707<br>13846<br>17182 | 361/2482<br>400/2482<br>479/2482 |
-| [F28](graphs/v11.3/F28_dist.png) | Process | 11.1<br>11.2<br>11.3 | 118745<br>120053<br>143253 | 130/196<br>133/196<br>149/196 |
+| [F28](graphs/v11.3/F28_dist.png) | Process | 11.1<br>11.2<br>11.3 | 118745<br>120053<br>143254 | 130/196<br>133/196<br>149/196 |
 | [F29](graphs/v11.3/F29_dist.png) | Purpose-of-raising | 11.1<br>11.2<br>11.3 | 0<br>0<br>34 | 0/22<br>0/22<br>4/22 |
 | [F30](graphs/v11.3/F30_dist.png) | Reproductive-level | 11.1<br>11.2<br>11.3 | 0<br>0<br>11 | 0/4<br>0/4<br>2/4 |
 | [F31](graphs/v11.3/F31_dist.png) | Animal-age-class | 11.1<br>11.2<br>11.3 | 957<br>1338<br>1339 | 7/46<br>7/46<br>10/46 |
